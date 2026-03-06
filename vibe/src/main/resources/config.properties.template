@@ -1,0 +1,34 @@
+# ============================================================
+# VIBE APPLICATION CONFIGURATION
+# Copy this to config.properties and fill in your real values
+# NEVER commit config.properties to GitHub (it's in .gitignore)
+# ============================================================
+
+# ── Database ────────────────────────────────────────────────
+db.url=jdbc:mysql://localhost:3306/vibe_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+db.username=vibe_user
+db.password=YOUR_DB_PASSWORD_HERE
+db.pool.max=10
+db.pool.min=2
+
+# ── Google OAuth 2.0 ────────────────────────────────────────
+# Get these from: https://console.cloud.google.com/apis/credentials
+google.client.id=YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com
+google.client.secret=YOUR_GOOGLE_CLIENT_SECRET
+# Must match exactly what you register in Google Console
+google.redirect.uri=http://localhost:8080/vibe/auth/callback
+
+# ── Google Places API ────────────────────────────────────────
+# Get this from: https://console.cloud.google.com/apis/library/places-backend.googleapis.com
+google.places.api.key=YOUR_GOOGLE_PLACES_API_KEY
+
+# ── App Settings ─────────────────────────────────────────────
+app.name=Vibe
+app.base.url=http://localhost:8080/vibe
+# Radius in meters for nearby places search
+app.places.radius=5000
+app.places.max.results=20
+app.activities.max.results=20
+
+# ── Session ──────────────────────────────────────────────────
+session.timeout.minutes=60
