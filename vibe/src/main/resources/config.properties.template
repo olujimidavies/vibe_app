@@ -6,8 +6,8 @@
 
 # ── Database ────────────────────────────────────────────────
 db.url=jdbc:mysql://localhost:3306/vibe_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
-db.username=vibe_user
-db.password=YOUR_DB_PASSWORD_HERE
+db.username=root
+db.password=Ajibola@2002
 db.pool.max=10
 db.pool.min=2
 
